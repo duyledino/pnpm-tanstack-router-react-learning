@@ -1,0 +1,9 @@
+# Global ignore
+.env
+.env.*
+.venv/
+venv/
+__pycache__/
+.idea/
+.vscode/
+*.pyc
